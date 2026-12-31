@@ -6,12 +6,13 @@
     <title>Maven Reader — Support</title>
     <meta
       name="description"
-      content="Support for Maven Reader, a simple ebook reader for PDFs and EPUBs."
+      content="Support for Maven Reader by Enscribe, a simple ebook reader for PDFs and EPUBs."
     />
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body>
     <main class="wrap">
+      <a class="brand" href="../">Enscribe</a>
       <nav class="crumbs">
         <a href="../">Apps</a> / Maven Reader
       </nav>
@@ -45,10 +46,16 @@
         <h2>Privacy</h2>
         <p>
           Read the
-          <a href="../privacy.html">Privacy Policy</a>.
+          <a href="../privacy.html">Enscribe Privacy Policy</a>.
         </p>
       </section>
 
+      <footer>
+        © <span id="y"></span> Enscribe
+        <script>
+          document.getElementById("y").textContent = new Date().getFullYear();
+        </script>
+      </footer>
     </main>
   </body>
 </html>

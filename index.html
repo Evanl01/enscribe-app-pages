@@ -3,18 +3,20 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>App support</title>
+    <title>Enscribe</title>
     <meta
       name="description"
-      content="Support and privacy information for the apps listed here."
+      content="Enscribe builds and publishes mobile apps. Support and privacy information for our products."
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main class="wrap">
-      <h1>App support</h1>
+      <p class="brand">Enscribe</p>
+      <h1>Mobile apps from Enscribe</h1>
       <p class="lead">
-        Help and privacy details for the apps below.
+        We design, build, and publish mobile apps. Use the links
+        below for product support and privacy details.
       </p>
 
       <section>
@@ -46,6 +48,12 @@
         </p>
       </section>
 
+      <footer>
+        © <span id="y"></span> Enscribe
+        <script>
+          document.getElementById("y").textContent = new Date().getFullYear();
+        </script>
+      </footer>
     </main>
   </body>
 </html>

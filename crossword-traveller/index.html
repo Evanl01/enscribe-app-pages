@@ -6,12 +6,13 @@
     <title>Crossword Traveller — Support</title>
     <meta
       name="description"
-      content="Support for Crossword Traveller."
+      content="Support for Crossword Traveller by Enscribe."
     />
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body>
     <main class="wrap">
+      <a class="brand" href="../">Enscribe</a>
       <nav class="crumbs">
         <a href="../">Apps</a> / Crossword Traveller
       </nav>
@@ -46,10 +47,16 @@
         <h2>Privacy</h2>
         <p>
           Read the
-          <a href="../privacy.html">Privacy Policy</a>.
+          <a href="../privacy.html">Enscribe Privacy Policy</a>.
         </p>
       </section>
 
+      <footer>
+        © <span id="y"></span> Enscribe
+        <script>
+          document.getElementById("y").textContent = new Date().getFullYear();
+        </script>
+      </footer>
     </main>
   </body>
 </html>
